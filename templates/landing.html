@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crop Recommendation System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #d0e8d0;
+      color: #1a202c;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #2a9d8f 0%, #0b0d0e 100%);
+      color: white;
+      padding: 4rem 2rem 6rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.75rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #041107e2;
+    }
+    header p {
+      font-size: 1.15rem;
+      max-width: 650px;
+      margin: 0 auto 2rem;
+      line-height: 1.5;
+      color: #f0f0f0;
+    }
+    header .btn-primary {
+      background-color: #e76f51;
+      border: none;
+      padding: 1rem 2.5rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: white;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 2rem;
+    }
+    header .btn-primary:hover {
+      background-color: #d65a3a;
+    }
+    main {
+      max-width: 1100px;
+      margin: -4rem auto 4rem;
+      padding: 0 1rem;
+    }
+    section.features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      flex: 1 1 300px;
+      max-width: 320px;
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-8px);
+    }
+    .feature-icon {
+      font-size: 3rem;
+      color: #2a9d8f;
+      margin-bottom: 1rem;
+    }
+    .feature-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+      color: #264653;
+    }
+    .feature-desc {
+      font-size: 1rem;
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #ddd;
+    }
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+      main {
+        margin: -2rem auto 2rem;
+      }
+      section.features {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav style="background-color: #264653; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center;">
+    <div style="color: #1bb50d; font-weight: 700; font-size: 1.5rem;">Crop-Master</div>
+  </nav>
+  <header role="banner" style="padding: 4rem 2rem 6rem; text-align: center; background: linear-gradient(90deg, #2a9d8f 0%, #264653 100%); color: white;">
+    <h1> Crop Recommendation System</h1>
+    <p>Agriculture is a crucial sector that supports global food production and economic stability. Modern machine learning techniques can be leveraged to analyze large datasets and provide accurate crop recommendations.</p>
+    <a href="/predict-form" class="btn-primary" aria-label="Get your crop recommendation now">Get Started</a>
+  </header>
+  <main>
+    <section aria-label="About the application" style="max-width: 700px; margin: 0 auto 3rem; padding: 0 1rem; text-align: center;">
+      <h2 style="font-weight: 700; color: #264653; margin-bottom: 0.5rem;">About This Application</h2>
+      <p style="font-size: 1rem; color: #555; line-height: 1.5;">
+        This Crop  Recommendation System leverages machine learning models trained on extensive climate and soil data to provide tailored crop recommendations. By inputting key environmental parameters, users receive insights to optimize crop selection and improve agricultural productivity sustainably.
+      </p>
+    </section>
+    <section class="features" aria-label="Key features and benefits" style="max-width: 900px; margin: 0 auto;">
+      <article class="feature-card" tabindex="0" style="max-width: 240px; padding: 0.5rem;">
+        <div class="feature-icon" aria-hidden="true" style="font-size: 2rem;">🌱</div>
+        <h2 class="feature-title" style="font-size: 1rem; margin-bottom: 0.3rem;">Data-Driven Crop Selection</h2>
+        <p class="feature-desc" style="font-size: 0.8rem;">Utilize comprehensive soil nutrient and climate data to identify the best crops for your land.</p>
+      </article>
+      <article class="feature-card" tabindex="0" style="max-width: 240px; padding: 0.5rem;">
+        <div class="feature-icon" aria-hidden="true" style="font-size: 2rem;">🧪</div>
+        <h2 class="feature-title" style="font-size: 1rem; margin-bottom: 0.3rem;">N, P, K Soil Nutrient Info</h2>
+        <p class="feature-desc" style="font-size: 0.8rem;">Analyze nitrogen, phosphorus, and potassium levels to optimize fertilizer use and crop health.</p>
+      </article>
+      <article class="feature-card" tabindex="0" style="max-width: 240px; padding: 0.5rem;">
+        <div class="feature-icon" aria-hidden="true" style="font-size: 2rem;">🌤️</div>
+        <h2 class="feature-title" style="font-size: 1rem; margin-bottom: 0.3rem;">Climate &amp; Weather Inputs</h2>
+        <p class="feature-desc" style="font-size: 0.8rem;">Incorporate temperature, humidity, rainfall, and other climatic factors as inputs for precise recommendations.</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 Crop Recommendation  System. All rights reserved.
+  </footer>
+</body>
+</html>
